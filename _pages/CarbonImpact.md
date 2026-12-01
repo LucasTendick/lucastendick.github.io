@@ -27,6 +27,7 @@ To start with some transparancy about my carbon impact, I will keep track here o
 * Geneva, Switzerland to visit the group of <a href='https://www.unige.ch/gap/qic/theory/'> quantum information theory group of Nicolas Brunner.</a> TGV to Geneva, ~600km ≈ 1.76 kg CO2e.
 * Lyon, France for the <a href='https://nuitdeschercheurs-france.eu/?LyoN'> Nuit européenne des chercheurs</a> outreach event. TER train from Geneva and TGV back to Paris, ~118km + ~439km ≈ 3.26 kg CO2e +  1.29 kg CO2e.
 * Sète, France for a group retreat. TGV back and forth, ~791km ≈ 2.32 kg CO2e.
+* Toulouse, France for the <a href='https://jiq2627.sciencesconf.org/'> Journées Informatique Quantique 26-27.</a> TGV from Paris back and forth, ~1600km ≈ 4.69 kg CO2e
 
 
 **Methodology**
